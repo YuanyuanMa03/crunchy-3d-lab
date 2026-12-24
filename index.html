@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>🍑</text></svg>" />
+  <title>脆皮解压工坊 · CRUNCHY 3D LAB</title>
+</head>
+<body>
+  <div id="app">
+    <header>
+      <div class="brand">
+        <div class="brand-title">
+          <span class="dot"></span>
+          <span id="toyName">冰脆蜜桃</span>
+        </div>
+        <div class="brand-sub" id="toySub">爆浆粉白脆壳 · 藏珠软芯</div>
+      </div>
+      <div class="top-actions">
+        <div class="stat-pill" title="当前脆壳破损率">
+          <span>碎壳</span>
+          <span class="num" id="crackPct">0%</span>
+        </div>
+        <button class="mini-btn" id="tempBtn" title="切换冰箱冷藏温度">🌤 22°C</button>
+        <button class="mini-btn" id="trayBtn" title="切换托盘材质">瓷盘</button>
+        <button class="icon-btn" id="soundBtn" aria-label="音效开关" title="双耳立体声 ASMR 开关">🔊</button>
+      </div>
+    </header>
+
+    <div class="stage-wrap" id="stageWrap">
+      <div class="hint-toast" id="hintToast">按住深捏破壳 · 划过托盘碎片可二次碾碎</div>
+      <canvas id="webgl"></canvas>
+    </div>
+
+    <div class="bottom-panel">
+      <!-- 手势工具 + DIY 淋蜡 -->
+      <div class="tool-row" id="toolRow">
+        <button class="tool-btn active" data-tool="press">👆 按压揉捏</button>
+        <button class="tool-btn" data-tool="peel">🔪 剥壳切皂</button>
+        <button class="tool-btn" data-tool="orbit">🔄 转视角</button>
+        <button class="tool-btn dip-btn" id="dipBtn">✨ 重新淋蜡</button>
+      </div>
+
+      <!-- 5 款 3D 原创造型切换坞 -->
+      <nav class="toy-dock" id="toyDock" aria-label="选择 3D 脆皮解压造型">
+        <button class="toy-btn active" data-id="peach">
+          <span class="emoji">🍑</span>
+          <span class="lbl">冰脆蜜桃</span>
+        </button>
+        <button class="toy-btn" data-id="soap">
+          <span class="emoji">🧼</span>
+          <span class="lbl">千层脆皂</span>
+        </button>
+        <button class="toy-btn" data-id="slime">
+          <span class="emoji">🌌</span>
+          <span class="lbl">史莱姆</span>
+        </button>
+        <button class="toy-btn" data-id="pudding">
+          <span class="emoji">🍮</span>
+          <span class="lbl">焦糖布蕾</span>
+        </button>
+        <button class="toy-btn" data-id="berry">
+          <span class="emoji">🍓</span>
+          <span class="lbl">雪媚娘</span>
+        </button>
+      </nav>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
